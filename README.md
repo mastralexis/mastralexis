@@ -2,10 +2,6 @@
 
 Undergraduate student at Harokopio University of Athens with a primary focus on software architecture and system design. My academic background has provided me with a solid foundation across multiple programming paradigms, including both imperative approaches ( object oriented and procedural) and declarative approaches (functional and logic programming). I apply this broad technical perspective to design and build clean, well-structured, and scalable software.
 
-<div align="center">
-  <img src="ps2Bios.gif" alt="PS2 Bios Animation" width="40%" />
-</div>
-
 ---
 
 ### Languages and Tools
