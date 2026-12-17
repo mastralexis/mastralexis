@@ -2,11 +2,6 @@
 
 Computer Science undergraduate at **Harokopio University of Athens** focused on **software architecture** and **system design**. I work across imperative (object-oriented, procedural) and declarative (functional, logic) paradigms to build clean, maintainable, and scalable software.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-05D9E8?style=for-the-badge&logo=linkedin&logoColor=1A1A2E)](https://linkedin.com/in/alexios-politis)
-[![Academic Email](https://img.shields.io/badge/Email-hua.gr-4A5568?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:it2023100@hua.gr)
-
-
-
 ---
 
 ### Featured Projects
