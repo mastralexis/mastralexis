@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/mastralexis/ps2-bios-screensaver">
+    <img src="assets/banner.webp" width="100%" alt="PS2 BIOS Clock rendered in C with raylib" />
+  </a>
+</p>
+
 ## About Me
 
 Computer Science undergraduate at **Harokopio University of Athens** focused on **software architecture** and **system design**. I work across imperative (object-oriented, procedural) and declarative (functional, logic) paradigms to build clean, maintainable, and scalable software.
