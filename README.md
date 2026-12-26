@@ -6,7 +6,7 @@
 
 ## About Me
 
-Computer Science undergraduate at **Harokopio University of Athens** focused on **software architecture** and **system design**. I work across imperative (object-oriented, procedural) and declarative (functional, logic) paradigms to build clean, maintainable, and scalable software.
+Computer Science undergraduate at **Harokopio University of Athens** focused on **systems programming** and **software architecture**. I'm also comfortable across procedural, object-oriented, functional, and logic paradigms, using the right tool to build clean, maintainable software.
 
 ---
 
