@@ -10,7 +10,7 @@ Computer Science undergraduate at **Harokopio University of Athens** focused on 
 
 ---
 
-### Featured Projects
+## Featured Projects
 
 - **[MyCityGovSystem](https://github.com/mastralexis/MyCityGovSystem)** — Municipal e-government platform with citizen, employee, and admin workflows (`Java · Spring Boot · Thymeleaf · Docker`)
   - *Architecture:* Split into two containerized services (`mycitygov` and `CitySmsService`) via Docker Compose, combining layered MVC/REST controllers, JWT authentication, OpenAPI docs, and a dedicated port/adapter boundary for SMS notifications.
@@ -23,7 +23,7 @@ Computer Science undergraduate at **Harokopio University of Athens** focused on 
 
 ---
 
-### Tech Stack
+## Tech Stack
 <div align="center">
 
 
