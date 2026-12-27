@@ -45,3 +45,12 @@ Computer Science undergraduate at **Harokopio University of Athens** focused on 
   <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=mastralexis&theme=transparent&hide_border=true&ring=05D9E8&fire=05D9E8&currStreakLabel=05D9E8&currStreakNum=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mastralexis&layout=compact&hide=html,css&hide_border=true&bg_color=00000000&title_color=05D9E8&text_color=8B949E" alt="Top Languages" />
 </div>
+
+<p align="center">
+  <a href="https://github.com/mastralexis/github-3d-contrib-towers">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-towers-dark.svg" />
+      <img src="assets/contrib-towers-light.svg" width="100%" alt="3D Contribution Towers" />
+    </picture>
+  </a>
+</p>
